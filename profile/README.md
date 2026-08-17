@@ -14,4 +14,4 @@ Google Cloud from a single YAML file.
 ### Links
 
 [Website](https://www.entigo.com) · [Infralib](https://www.entigo.com/infralib) ·
-[Documentation](https://docs.entigo.com) · [Entigo Platform](https://ww
+[Documentation](https://docs.entigo.com) · [Entigo Platform](https://www.entigo.com/platform)
