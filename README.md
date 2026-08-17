@@ -1,15 +1,1 @@
 ## Entigo
-
-We build and operate Kubernetes platforms for organisations that would rather
-ship software than maintain infrastructure. Our open-source framework, Infralib, installs and continuously updates the stack a platform team would otherwise assemble by hand: Kubernetes, ArgoCD, observability, DNS and TLS, SSO.
-
-### Where to start
-
-**[entigo-infralib-agent](https://github.com/entigolabs/entigo-infralib-agent)** —
-start here. A Go CLI that provisions and updates a full platform on AWS or
-Google Cloud from a single YAML file.
-
-### Links
-
-[Website](https://www.entigo.com) · [Infralib](https://www.entigo.com/infralib) ·
-[Documentation](https://docs.entigo.com) · [Entigo Platform](https://ww
