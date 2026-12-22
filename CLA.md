@@ -18,7 +18,7 @@ You accept and agree to the following terms and conditions for Your Contribution
 
 **2.2.** The License covers all manners of use, including those for commercial purposes.
 
-**2.3.** Without limiting Section 2.1, Entigo may distribute Your Contributions under the license of the Work (currently AGPL-3.0 for Infralib) or under any other license terms, including any other open source, proprietary or commercial terms. Entigo may also use them in hosted or managed services. Your Contributions are provided voluntarily and free of charge.
+**2.3.** Without limiting Section 2.1, Entigo may distribute Your Contributions under the license of the Work or under any other license terms, including any other open source, proprietary or commercial terms. Entigo may also use them in hosted or managed services. Your Contributions are provided voluntarily and free of charge.
 
 **2.4.** Entigo may transfer this License to a third party without Your consent, for example in a merger or a sale of the Work.
 
@@ -38,7 +38,7 @@ You accept and agree to the following terms and conditions for Your Contribution
 
 **4.4.** If You are a Corporation, You represent that You hold, or have obtained from Your Designated Contributors, the rights required to grant the License for Contributions submitted by Your Designated Contributors. You also represent that each Designated Contributor is authorized to submit Contributions on Your behalf.
 
-**4.5.** A Corporation shall notify Entigo of its Designated Contributors through Entigo’s CLA tool or by e-mail.
+**4.5.** A Corporation shall notify Entigo of its Designated Contributors in writing, including by e-mail, by naming their GitHub user accounts, by naming one or more GitHub organizations, or both. Where a Corporation names a GitHub organization, every member of that organization is a Designated Contributor for as long as they remain a member, and the Corporation is responsible for who is a member of it.
 
 ## 5. Support and warranty
 
@@ -52,7 +52,7 @@ You accept and agree to the following terms and conditions for Your Contribution
 
 **7.1.** You agree to notify Entigo of any facts or circumstances of which You become aware that would make any of Your representations under this Agreement inaccurate in any respect.
 
-**7.2.** A Corporation shall also notify Entigo when any change is required to the list of Designated Contributors.
+**7.2.** A Corporation shall also notify Entigo when any change is required to the GitHub user accounts or GitHub organizations it has named under Section 4.5.
 
 ## 8. Governing law
 
@@ -60,3 +60,6 @@ You accept and agree to the following terms and conditions for Your Contribution
 
 By clicking “Agree”, You accept this Agreement.
 
+## 9. Acceptance
+**9.1.** A natural person accepts this Agreement by posting the acceptance statement that Entigo requests in a pull request as a comment on that pull request, from their own GitHub user account.
+**9.2.** A Corporation accepts this Agreement by a written confirmation to Entigo, including by e-mail, from a person authorized to bind the Corporation (see Section 4.3). Designated Contributors do not accept this Agreement themselves: their Contributions are covered by the Corporation's acceptance.
