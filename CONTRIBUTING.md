@@ -53,7 +53,7 @@ you accept.
 
 Every commit must be signed off, whoever you are:
 
-    git commit -s
+    `git commit -s`
 
 This adds a `Signed-off-by:` line with your name and email, certifying that you
 wrote the change or otherwise have the right to submit it, as set out in the
