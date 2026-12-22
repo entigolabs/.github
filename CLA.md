@@ -58,8 +58,8 @@ You accept and agree to the following terms and conditions for Your Contribution
 
 **8.1.** This Agreement is governed by the laws of the Republic of Estonia, without regard to its conflict-of-laws rules. Any dispute arising out of or in connection with this Agreement shall be settled by Harju County Court, without prejudice to any provisions of law that cannot be derogated from.
 
-By clicking “Agree”, You accept this Agreement.
-
 ## 9. Acceptance
+
 **9.1.** A natural person accepts this Agreement by posting the acceptance statement that Entigo requests in a pull request as a comment on that pull request, from their own GitHub user account.
-**9.2.** A Corporation accepts this Agreement by a written confirmation to Entigo, including by e-mail, from a person authorized to bind the Corporation (see Section 4.3). Designated Contributors do not accept this Agreement themselves: their Contributions are covered by the Corporation's acceptance.
+
+**9.2.** A Corporation accepts this Agreement by a written confirmation to Entigo, including by e-mail, from a person authorized to bind the Corporation (see Section 4.3). Designated Contributors do not accept this Agreement themselves: their Contributions are covered by the Corporation’s acceptance.
