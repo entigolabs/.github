@@ -13,28 +13,34 @@ including under license terms other than the repository's own. You keep all
 other rights in your contribution.
 
 A bot checks every pull request and tells you in a comment if something is
-missing. How you are covered depends on who owns the work you contribute.
+missing. Everyone accepts the CLA themselves. What has to happen before you
+accept depends on who owns the work you contribute.
 
 ### If you contribute as part of your job
 
 When your employer has rights to the work you create, which is usually the case
-for work done as part of your job, your employer accepts the CLA, not you.
+for work done as part of your job, your employer accepts the CLA first, and
+then you accept it too.
 
 1. A person authorised to represent the company confirms to us in writing that
  the company accepts the CLA. Contact info@entigo.com.
 2. The company tells us who contributes on its behalf. It can name individual
  GitHub user accounts, name its GitHub organisation, or both.
-3. From then on your pull requests are covered. You do not accept anything
- yourself.
+3. You then accept the CLA yourself, on your first pull request, as described
+ under [If you contribute as an individual](#if-you-contribute-as-an-individual).
+ Your company's acceptance does not replace your own.
+
+Do not accept before your company has accepted the CLA. If you are not sure
+whether it has, ask your company or contact us first.
 
 If your company named its GitHub organisation, the bot can only recognise you
 when your membership of that organisation is public. On the organisation's
 **People** page on GitHub, find your own name and change the visibility from
 private to public.
 
-If the bot asks you to accept the CLA although you contribute for a company, do
-not accept. Your company has either not accepted the CLA yet, or has not named
-you. Ask them, or contact us.
+If the bot tells you that you are not on the list of designated contributors,
+your company has either not accepted the CLA yet, or has not named you. Ask
+them, or contact us.
 
 ### If you contribute as an individual
 
