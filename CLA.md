@@ -62,4 +62,4 @@ You accept and agree to the following terms and conditions for Your Contribution
 
 **9.1.** A natural person accepts this Agreement by posting the acceptance statement that Entigo requests in a pull request as a comment on that pull request, from their own GitHub user account.
 
-**9.2.** A Corporation accepts this Agreement by a written confirmation to Entigo, including by e-mail, from a person authorized to bind the Corporation (see Section 4.3). Designated Contributors do not accept this Agreement themselves: their Contributions are covered by the Corporation’s acceptance.
+**9.2.** A Corporation accepts this Agreement by a written confirmation to Entigo, including by e-mail, from a person authorized to bind the Corporation (see Section 4.3). Each Designated Contributor also accepts this Agreement themselves as a natural person under Section 9.1, after the Corporation has accepted it: the Corporation’s acceptance does not replace the Designated Contributor’s own.
