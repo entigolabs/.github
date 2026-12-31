@@ -17,3 +17,7 @@ Google Cloud from a single YAML file.
 [Documentation](https://docs.entigo.com) · [Entigo Platform](https://www.entigo.com/platform)
 
 Infralib is open source under AGPL-3.0 — the [agent](https://github.com/entigolabs/entigo-infralib-agent), and the [modules](https://github.com/entigolabs/entigo-infralib).
+
+### Contributing
+
+Contributions are welcome. Start with the [contributing guide](https://github.com/entigolabs/.github/blob/main/CONTRIBUTING.md); pull requests from outside the organisation need an accepted [Contributor License Agreement](https://github.com/entigolabs/.github/blob/main/CLA.md).
